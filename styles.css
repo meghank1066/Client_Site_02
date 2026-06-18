@@ -1,0 +1,777 @@
+:root {
+  --mint: #dff5e8;
+  --mint-dark: #bfe7ce;
+  --mint-accent: #9fd8b8;
+  --cream: #fafaf7;
+  --text: #2d3a32;
+  --white: #ffffff;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--mint);
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+    line-height:1.6;
+}
+
+:root{
+    --mint:#dff5e8;
+    --mint-dark:#c8ecd8;
+    --mint-accent:#a8dcbc;
+    --cream:#fafaf7;
+    --white:#fff;
+    --text:#2f3b34;
+}
+
+header{
+    background:white;
+    padding:1.2rem 6%;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    font-weight:600;
+}
+
+.nav-links{
+    display:flex;
+    gap:2rem;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--text);
+}
+
+.hero{
+    min-height:85vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    padding:5rem 8%;
+    background:linear-gradient(
+        135deg,
+        var(--mint),
+        var(--mint-dark)
+    );
+}
+
+.hero-content h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:5rem;
+    line-height:0.9;
+    margin-bottom:1rem;
+}
+
+.hero-content p{
+    max-width:500px;
+    margin-bottom:2rem;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:1rem;
+}
+
+.hero-buttons a{
+    text-decoration:none;
+    padding:14px 32px;
+    border-radius:50px;
+    background:white;
+    color:var(--text);
+    font-weight:500;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:25px;
+    object-fit:cover;
+}
+
+.featured-products{
+    background:white;
+    padding:6rem 8%;
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:4rem;
+}
+
+.section-header h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:2rem;
+}
+
+.product-card{
+    text-align:center;
+}
+
+.product-card img{
+    width:100%;
+    aspect-ratio:1/1.2;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.product-card h3{
+    margin-top:1rem;
+}
+
+.product-card span{
+    display:block;
+    margin:1rem 0;
+    font-weight:600;
+}
+
+.product-card button{
+    border:none;
+    background:var(--mint-accent);
+    padding:12px 24px;
+    border-radius:999px;
+    cursor:pointer;
+}
+
+.philosophy{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4rem;
+    padding:6rem 8%;
+    background:var(--mint-dark);
+}
+
+.philosophy h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+    margin-bottom:1rem;
+}
+
+.philosophy img{
+    width:100%;
+    border-radius:20px;
+}
+
+.testimonial{
+    padding:8rem 15%;
+    text-align:center;
+    background:white;
+}
+
+.testimonial blockquote{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+    line-height:1.2;
+}
+
+.newsletter{
+    background:var(--mint-dark);
+    padding:6rem 8%;
+    text-align:center;
+}
+
+.newsletter h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+}
+
+.newsletter form{
+    margin-top:2rem;
+    display:flex;
+    justify-content:center;
+    gap:1rem;
+}
+
+.newsletter input{
+    width:350px;
+    padding:16px;
+    border:none;
+    border-radius:50px;
+}
+
+.newsletter button{
+    padding:16px 32px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    cursor:pointer;
+}
+
+footer{
+    background:white;
+    padding:4rem 8%;
+}
+
+.footer-columns{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:3rem;
+}
+
+.footer-columns h4{
+    margin-bottom:1rem;
+}
+
+.footer-columns a{
+    display:block;
+    margin-bottom:.5rem;
+    text-decoration:none;
+    color:var(--text);
+}
+
+.footer-bottom{
+    margin-top:3rem;
+    border-top:1px solid #ddd;
+    padding-top:2rem;
+    text-align:center;
+}
+
+
+
+
+.announcement-bar{
+   width:100%;
+    background:#a8dcbc;
+    color:#2f3b34;
+    overflow:hidden;
+    padding:12px 0;
+}
+
+.ticker{
+    display:flex;
+    width:200%;
+    animation:scrollTicker 25s linear infinite;
+}
+
+.ticker span{
+    width:20%;
+    flex-shrink:0;
+    text-align:center;
+    font-size:.9rem;
+    font-weight:500;
+    letter-spacing:1px;
+    white-space:nowrap;
+}
+
+@keyframes scrollTicker{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+/* ROUTINE SECTION */
+
+.routine{
+    padding:7rem 8%;
+    background:white;
+    text-align:center;
+}
+
+.routine h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+    margin-bottom:4rem;
+    color:var(--text);
+}
+
+.routine-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:2rem;
+}
+
+.step{
+    background:var(--mint);
+    padding:3rem 2rem;
+    border-radius:24px;
+    transition:.3s ease;
+}
+
+.step:hover{
+    transform:translateY(-8px);
+}
+
+.step span{
+    display:block;
+    font-size:3rem;
+    font-weight:300;
+    color:var(--mint-accent);
+    margin-bottom:1rem;
+}
+
+.step h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    margin-bottom:1rem;
+}
+
+.step p{
+    color:#666;
+    line-height:1.7;
+}
+
+/* TESTIMONIAL */
+
+.testimonial{
+    background:var(--mint-dark);
+    padding:8rem 15%;
+    text-align:center;
+}
+
+.testimonial blockquote{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+    line-height:1.2;
+    max-width:900px;
+    margin:0 auto 2rem;
+    color:var(--text);
+}
+
+.testimonial p{
+    font-size:1rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+    background:white;
+    text-align:center;
+    padding:7rem 8%;
+}
+
+.newsletter h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+    margin-bottom:1rem;
+}
+
+.newsletter p{
+    max-width:600px;
+    margin:0 auto 2rem;
+    color:#666;
+}
+
+.newsletter form{
+    display:flex;
+    justify-content:center;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.newsletter input{
+    width:400px;
+    max-width:100%;
+    padding:18px 24px;
+    border:1px solid #ddd;
+    border-radius:999px;
+    font-size:1rem;
+}
+
+.newsletter button{
+    padding:18px 36px;
+    border:none;
+    border-radius:999px;
+    background:var(--mint-accent);
+    color:var(--text);
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.newsletter button:hover{
+    transform:translateY(-2px);
+}
+
+/* INSTAGRAM */
+
+.social-proof{
+    padding:7rem 8%;
+    background:var(--mint);
+}
+
+.social-proof h2{
+    text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+    margin-bottom:3rem;
+}
+
+.instagram-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1.5rem;
+}
+
+.instagram-grid img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.3s ease;
+}
+
+.instagram-grid img:hover{
+    transform:scale(1.03);
+}
+
+/* FOOTER */
+
+footer{
+    background:white;
+    padding:5rem 8% 2rem;
+}
+
+.footer-columns{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:4rem;
+    margin-bottom:3rem;
+}
+
+.footer-columns h4{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.7rem;
+    margin-bottom:1rem;
+}
+
+.footer-columns a{
+    display:block;
+    text-decoration:none;
+    color:#666;
+    margin-bottom:.8rem;
+    transition:.3s;
+}
+
+.footer-columns a:hover{
+    color:var(--text);
+}
+
+.footer-bottom{
+    border-top:1px solid #e8e8e8;
+    padding-top:2rem;
+    text-align:center;
+    color:#888;
+}
+
+
+.insta-card{
+    aspect-ratio:1/1;
+    border-radius:20px;
+    background-size:cover;
+    background-position:center;
+}
+
+.insta-1{
+    background-image:url('https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800');
+}
+
+.insta-2{
+    background-image:url('https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800');
+}
+
+.insta-3{
+    background-image:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800');
+}
+
+.insta-4{
+    background-image:url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800');
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:1.5rem;
+}
+
+.nav-actions a{
+    color:var(--text);
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s ease;
+}
+
+.nav-actions a:hover{
+    transform:translateY(-2px);
+    opacity:.7;
+}
+
+.nav-actions svg{
+    width:22px;
+    height:22px;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1024px){
+
+    .hero,
+    .philosophy{
+        grid-template-columns:1fr;
+        gap:3rem;
+    }
+
+    .hero-content{
+        text-align:center;
+    }
+
+    .hero-content p{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .product-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .routine-grid{
+        grid-template-columns:1fr;
+    }
+
+    .instagram-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-columns{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero-content h2{
+        font-size:4rem;
+    }
+
+    .philosophy h2{
+        font-size:3rem;
+    }
+
+    .routine h2,
+    .newsletter h2,
+    .social-proof h2{
+        font-size:3rem;
+    }
+
+    .testimonial blockquote{
+        font-size:2.5rem;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px){
+
+    header{
+        padding:1rem 5%;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:1rem;
+    }
+
+    .logo h1,
+    .logo a{
+        font-size:1.8rem;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:1rem;
+    }
+
+    .nav-actions{
+        gap:1rem;
+    }
+
+    .announcement-bar{
+        padding:10px 0;
+    }
+
+    .ticker span{
+        font-size:.75rem;
+    }
+
+    .hero{
+        min-height:auto;
+        padding:4rem 5%;
+        gap:2rem;
+    }
+
+    .hero-content h2{
+        font-size:3rem;
+    }
+
+    .hero-image img{
+        border-radius:20px;
+    }
+
+    .featured-products,
+    .routine,
+    .newsletter,
+    .social-proof,
+    .philosophy{
+        padding:5rem 5%;
+    }
+
+    .section-header h2,
+    .routine h2,
+    .newsletter h2,
+    .social-proof h2{
+        font-size:2.5rem;
+    }
+
+    .product-grid{
+        grid-template-columns:1fr;
+    }
+
+    .product-card img{
+        max-width:450px;
+        margin:auto;
+        display:block;
+    }
+
+    .philosophy{
+        grid-template-columns:1fr;
+    }
+
+    .philosophy h2{
+        font-size:2.5rem;
+    }
+
+    .routine-grid{
+        grid-template-columns:1fr;
+    }
+
+    .step{
+        padding:2rem;
+    }
+
+    .step span{
+        font-size:2.5rem;
+    }
+
+    .step h3{
+        font-size:1.8rem;
+    }
+
+    .testimonial{
+        padding:5rem 8%;
+    }
+
+    .testimonial blockquote{
+        font-size:2rem;
+    }
+
+    .newsletter form{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .newsletter input,
+    .newsletter button{
+        width:100%;
+        max-width:500px;
+    }
+
+    .instagram-grid{
+        grid-template-columns:1fr;
+    }
+
+    footer{
+        padding:4rem 5% 2rem;
+    }
+
+    .footer-columns{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:2rem;
+    }
+}
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width: 480px){
+
+    .hero-content h2{
+        font-size:2.3rem;
+    }
+
+    .section-header h2,
+    .routine h2,
+    .newsletter h2,
+    .social-proof h2{
+        font-size:2rem;
+    }
+
+    .philosophy h2{
+        font-size:2rem;
+    }
+
+    .testimonial blockquote{
+        font-size:1.5rem;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .hero-buttons a{
+        width:100%;
+        text-align:center;
+    }
+
+    .step{
+        padding:1.5rem;
+    }
+
+    .ticker{
+        width:300%;
+    }
+
+    .ticker span{
+        width:auto;
+        padding:0 2rem;
+    }
+}
+

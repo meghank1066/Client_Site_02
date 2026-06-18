@@ -1,0 +1,525 @@
+
+/* CONTACT HERO */
+
+.about-hero{
+    padding:10rem 8%;
+    text-align:center;
+    background:linear-gradient(
+        180deg,
+        var(--mint) 0%,
+        #f8fffb 100%
+    );
+}
+
+.about-hero-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.about-hero p:first-child{
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:.85rem;
+    font-weight:600;
+    margin-bottom:1rem;
+}
+
+.logo h1,
+    .logo a{
+        font-size:1.8rem;
+    }
+    
+.about-hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:5rem;
+    line-height:.95;
+    margin-bottom:1.5rem;
+}
+
+.about-hero p:last-child{
+    color:#666;
+    line-height:1.8;
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+    padding:8rem 8%;
+    display:grid;
+    grid-template-columns:420px 1fr;
+    gap:5rem;
+    background:white;
+}
+
+.contact-info h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3.5rem;
+    margin-bottom:1rem;
+}
+
+.contact-info > p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:3rem;
+}
+
+.contact-details{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+.contact-details p{
+    line-height:1.8;
+    color:#666;
+}
+
+.contact-details strong{
+    display:block;
+    color:var(--text);
+    margin-bottom:.3rem;
+}
+
+/* FORM */
+
+.contact-form-wrapper{
+    background:#f8fffb;
+    padding:3rem;
+    border-radius:30px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:1.2rem;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:18px 22px;
+    border:1px solid #e5e5e5;
+    border-radius:18px;
+    font-size:1rem;
+    font-family:inherit;
+    background:white;
+    transition:.3s ease;
+}
+
+.contact-form textarea{
+    min-height:180px;
+    resize:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    outline:none;
+    border-color:var(--mint-accent);
+}
+
+.contact-form button{
+    margin-top:.5rem;
+    padding:18px;
+    border:none;
+    border-radius:999px;
+    background:var(--mint-accent);
+    color:var(--text);
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+.contact-form button:hover{
+    transform:translateY(-2px);
+}
+
+/* FAQ */
+
+.about-values{
+    padding:8rem 8%;
+    background:var(--mint);
+    text-align:center;
+}
+
+.about-values h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4.5rem;
+    margin-bottom:4rem;
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:2rem;
+}
+
+.value-card{
+    background:white;
+    padding:3rem;
+    border-radius:24px;
+    box-shadow:0 10px 40px rgba(0,0,0,.05);
+    transition:.3s ease;
+}
+
+.value-card:hover{
+    transform:translateY(-6px);
+}
+
+.value-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    margin-bottom:1rem;
+}
+
+.value-card p{
+    color:#666;
+    line-height:1.8;
+}
+
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:1.5rem;
+}
+
+.nav-actions a{
+    color:var(--text);
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s ease;
+}
+
+.nav-actions a:hover{
+    transform:translateY(-2px);
+    opacity:.7;
+}
+
+.nav-actions svg{
+    width:22px;
+    height:22px;
+}
+
+
+/* CONTACT HERO */
+
+.about-hero{
+    padding:10rem 8%;
+    text-align:center;
+    background:linear-gradient(
+        180deg,
+        var(--mint) 0%,
+        #f8fffb 100%
+    );
+}
+
+.about-hero-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.about-hero p:first-child{
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:.85rem;
+    font-weight:600;
+    margin-bottom:1rem;
+}
+
+.about-hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:5rem;
+    line-height:.95;
+    margin-bottom:1.5rem;
+}
+
+.about-hero p:last-child{
+    color:#666;
+    line-height:1.8;
+    max-width:650px;
+    margin:auto;
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+    padding:8rem 8%;
+    display:grid;
+    grid-template-columns:420px 1fr;
+    gap:5rem;
+    background:white;
+}
+
+.contact-info h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3.5rem;
+    margin-bottom:1rem;
+}
+
+.contact-info > p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:3rem;
+}
+
+.contact-details{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+.contact-details p{
+    line-height:1.8;
+    color:#666;
+}
+
+.contact-details strong{
+    display:block;
+    color:var(--text);
+    margin-bottom:.3rem;
+}
+
+/* FORM */
+
+.contact-form-wrapper{
+    background:#f8fffb;
+    padding:3rem;
+    border-radius:30px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:1.2rem;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:18px 22px;
+    border:1px solid #e5e5e5;
+    border-radius:18px;
+    font-size:1rem;
+    font-family:inherit;
+    background:white;
+    transition:.3s ease;
+}
+
+.contact-form textarea{
+    min-height:180px;
+    resize:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    outline:none;
+    border-color:var(--mint-accent);
+}
+
+.contact-form button{
+    margin-top:.5rem;
+    padding:18px;
+    border:none;
+    border-radius:999px;
+    background:var(--mint-accent);
+    color:var(--text);
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+.contact-form button:hover{
+    transform:translateY(-2px);
+}
+
+/* FAQ */
+
+.about-values{
+    padding:8rem 8%;
+    background:var(--mint);
+    text-align:center;
+}
+
+.about-values h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4.5rem;
+    margin-bottom:4rem;
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:2rem;
+}
+
+.value-card{
+    background:white;
+    padding:3rem;
+    border-radius:24px;
+    box-shadow:0 10px 40px rgba(0,0,0,.05);
+    transition:.3s ease;
+}
+
+.value-card:hover{
+    transform:translateY(-6px);
+}
+
+.value-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    margin-bottom:1rem;
+}
+
+.value-card p{
+    color:#666;
+    line-height:1.8;
+}
+
+/* NAV ICONS */
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:1.5rem;
+}
+
+.nav-actions a{
+    color:var(--text);
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s ease;
+}
+
+.nav-actions a:hover{
+    transform:translateY(-2px);
+    opacity:.7;
+}
+
+.nav-actions svg{
+    width:22px;
+    height:22px;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width:1024px){
+
+    .contact-section{
+        grid-template-columns:1fr;
+        gap:4rem;
+    }
+
+    .about-hero h1{
+        font-size:4rem;
+    }
+
+    .contact-info{
+        text-align:center;
+    }
+
+    .about-values h2{
+        font-size:3.5rem;
+    }
+
+    .values-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px){
+
+    .about-hero{
+        padding:6rem 5%;
+    }
+
+    .about-hero h1{
+        font-size:3rem;
+    }
+
+    .about-hero p:last-child{
+        font-size:.95rem;
+    }
+
+    .contact-section{
+        padding:5rem 5%;
+    }
+
+    .contact-info h2{
+        font-size:2.5rem;
+    }
+
+    .contact-details{
+        gap:1.5rem;
+    }
+
+    .contact-form-wrapper{
+        padding:2rem;
+        border-radius:20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+        padding:16px;
+    }
+
+    .about-values{
+        padding:5rem 5%;
+    }
+
+    .about-values h2{
+        font-size:3rem;
+    }
+
+    .value-card{
+        padding:2rem;
+    }
+
+    .value-card h3{
+        font-size:1.7rem;
+    }
+}
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width:480px){
+
+    .about-hero h1{
+        font-size:2.3rem;
+    }
+
+    .contact-info h2{
+        font-size:2rem;
+    }
+
+    .about-values h2{
+        font-size:2.3rem;
+    }
+
+    .contact-form-wrapper{
+        padding:1.5rem;
+    }
+
+    .contact-form button{
+        width:100%;
+    }
+
+    .value-card{
+        padding:1.5rem;
+    }
+
+    .value-card h3{
+        font-size:1.5rem;
+    }
+}
